@@ -35,5 +35,4 @@ Power BI, DAX, Microsoft Excel
 - `Mobile_Sales_Data.xlsx`: source data
 - `.pbix` file: Power BI dashboard
 
-## Credit
-Built as part of a Power BI course (Skill Course), using the course dataset.
+
